@@ -1,0 +1,37 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "experimentalDecorators": true,
+    "useDefineForClassFields": false,
+    "module": "ESNext",
+    "types": ["vite/client"],
+    "lib": [
+      "ES2022",
+      "DOM",
+      "DOM.Iterable"
+    ],
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "skipLibCheck": true,
+    "moduleResolution": "bundler",
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "allowJs": true,
+    "jsx": "react-jsx",
+    "paths": {
+      "fastgeneralchemistry": ["./src/packages/fastgeneralchemistry/index.ts"],
+      "fastgeneralchemistry/ir": ["./src/packages/fastgeneralchemistry/ir/index.ts"],
+      "fastgeneralchemistry/svg": ["./src/packages/fastgeneralchemistry/drivers/svg/index.ts"],
+      "fastgeneralchemistry/canvas": ["./src/packages/fastgeneralchemistry/drivers/canvas/index.ts"],
+      "fastgeneralchemistry/themes": ["./src/packages/fastgeneralchemistry/themes/index.ts"],
+      "fastgeneralchemistry/errors": ["./src/packages/fastgeneralchemistry/errors/index.ts"],
+      "fastgeneralchemistry/serialization": ["./src/packages/fastgeneralchemistry/serialization/index.ts"],
+      "fastgeneralchemistry/types": ["./src/packages/fastgeneralchemistry/types/index.ts"],
+      "@/*": ["./*"]
+    },
+    "allowImportingTsExtensions": true,
+    "noEmit": true
+  },
+  "exclude": ["dist", "src/packages/fastgeneralchemistry/tests"]
+}

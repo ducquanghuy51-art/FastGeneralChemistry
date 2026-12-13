@@ -1,0 +1,6 @@
+{
+  "name": "JSAtlas — fastgeneralchemistry",
+  "description": "Pure functional general chemistry computation library (fastgeneralchemistry) and interactive JSAtlas API explorer with live SVG/Canvas SceneIR sandbox.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
